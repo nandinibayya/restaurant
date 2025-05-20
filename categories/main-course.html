@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Main Course</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <script src="../js/script.js" defer></script>
+</head>
+<body>
+
+    <main class="menu-items" id="main-course-menu"></main>
+    <section id="main-course">
+        <h2>Main Course</h2>
+
+        <h3>Breads</h3>
+        <ul>
+            <li data-id="naan"
+                data-image="../images/naan.jpg"
+                data-description="A soft and fluffy flatbread made from wheat flour, often cooked in a tandoor oven."
+                data-price="₹60">Naan</li>
+            <li data-id="roti"
+                data-image="../images/roti.jpg"
+                data-description="A simple and wholesome flatbread made from whole wheat flour, typically cooked on a griddle."
+                data-price="₹50">Roti</li>
+            <li data-id="paratha"
+                data-image="../images/paratha.jpg"
+                data-description="A layered and often flaky flatbread, can be plain or stuffed with vegetables or cheese."
+                data-price="₹70">Paratha</li>
+        </ul>
+        <div class="item-details-container" style="display: none;">
+            <h3 id="item-name"></h3>
+            <img id="item-image" src="" alt="" style="max-width: 150px; height: auto; margin-bottom: 10px; object-fit: cover;">
+            <p id="item-description"></p>
+            <p class="item-price"></p>
+        </div>
+    </section>
+
+    <section id="vegetarian-dishes">
+        <h3>Vegetarian Dishes</h3>
+        <ul>
+            <li data-id="aloogobi"
+                data-image="../images/aloogobi.jpg"
+                data-description="Potatoes and cauliflower cooked in a spicy and flavorful gravy."
+                data-price="₹220">Aloo Gobi</li>
+            <li data-id="palakpaneer"
+                data-image="../images/palakpaneer.jpg"
+                data-description="Spinach and cottage cheese cooked in a creamy and delicious curry."
+                data-price="₹250">Palak Paneer</li>
+            <li data-id="chanamasala"
+                data-image="../images/chanamasalajpg.jpg"
+                data-description="Chickpeas cooked in a tangy and flavorful tomato and onion gravy."
+                data-price="₹200">Chana Masala</li>
+            <li data-id="rajma"
+                data-image="../images/rajma.jpg"
+                data-description="Red kidney beans cooked in a rich and aromatic tomato and spice gravy."
+                data-price="₹230">Rajma</li>
+            <li data-id="dalmakhani"
+                data-image="../images/dalmakhani.jpg"
+                data-description="Creamy and buttery lentil stew, slow-cooked to perfection."
+                data-price="₹240">Dal Makhani</li>
+            <li data-id="paneerbuttermasala"
+                data-image="../images/paneerbuttermasala.jpg"
+                data-description="Cottage cheese simmered in a rich and creamy tomato and butter sauce."
+                data-price="₹270">Paneer Butter Masala</li>
+            <li data-id="malaikofta"
+                data-image="../images/malaikofta.jpg"
+                data-description="Delicious vegetable and cheese balls served in a creamy and mildly sweet tomato sauce."
+                data-price="₹260">Malai Kofta</li>
+            <li data-id="chillipaneer"
+                data-image="../images/chillipaneer.jpg"
+                data-description="Cottage cheese cubes cooked in a spicy and tangy Indo-Chinese sauce."
+                data-price="₹280">Chilli Paneer</li>
+            <li data-id="bhindimasala"
+                data-image="../images/bhindimasalajpg.jpg"
+                data-description="Okra cooked in a spicy and flavorful tomato and onion based gravy."
+                data-price="₹210">Bhindi Masala</li>
+            <li data-id="mushroommatarmalai"
+                data-image="../images/mushroommatarmalai.jpg"
+                data-description="Mushrooms and green peas cooked in a rich and creamy tomato-based gravy."
+                data-price="₹250">Mushroom Matar Malai</li>
+        </ul>
+        <div class="item-details-container" style="display: none;">
+            <h3 id="item-name"></h3>
+            <img id="item-image" src="" alt="" style="max-width: 150px; height: auto; margin-bottom: 10px; object-fit: cover;">
+            <p id="item-description"></p>
+            <p class="item-price"></p>
+        </div>
+    </section>
+
+    <section id="non-vegetarian-dishes">
+        <h3>Non-Vegetarian Dishes</h3>
+        <ul>
+            <li data-id="butterchicken"
+                data-image="../images/butterchicken.jpg"
+                data-description="Tender chicken pieces in a rich and creamy tomato and butter sauce."
+                data-price="₹350">Butter Chicken</li>
+            <li data-id="chickentikkamasala"
+                data-image="../images/chickentikka.jpg"
+                data-description="Marinated and grilled chicken cooked in a creamy tomato and spice sauce."
+                data-price="₹360">Chicken Tikka Masala</li>
+            <li data-id="chickencurry"
+                data-image="../images/chickencurry.jpg"
+                data-description="Chicken cooked in a flavorful gravy made with a variety of spices and tomatoes."
+                data-price="₹320">Chicken Curry</li>
+            <li data-id="lambroganjosh"
+                data-image="../images/lamb.jpg"
+                data-description="Tender lamb cooked in a rich and aromatic creamy tomato and spice sauce."
+                data-price="₹400">Lamb Rogan Josh</li>
+            <li data-id="tandoorichicken"
+                data-image="../images/tandoori.jpg"
+                data-description="Chicken marinated in yogurt and a blend of tandoori spices, cooked in a tandoor oven."
+                data-price="₹300">Tandoori Chicken</li>
+            
+            <li data-id="fishcurry"
+                data-image="../images/fishcurry.jpg"
+                data-description="Fish cooked in a flavorful curry with a variety of spices and a tomato-based gravy."
+                data-price="₹340">Fish Curry</li>
+        </ul>
+        <div class="item-details-container" style="display: none;">
+            <h3 id="item-name"></h3>
+            <img id="item-image" src="" alt="" style="max-width: 150px; height: auto; margin-bottom: 10px; object-fit: cover;">
+            <p id="item-description"></p>
+            <p class="item-price"></p>
+        </div>
+    </section>
+
+    <section id="rice-dishes">
+        <h3>Rice Dishes</h3>
+        <ul>
+            <li data-id="vegetablebiryani"
+                data-image="../images/vegbiryani.jpg"
+                data-description="Fragrant rice cooked with a colorful assortment of vegetables and aromatic spices."
+                data-price="₹260">Vegetable Biryani</li>
+            <li data-id="chickenbiryanirice"
+                data-image="../images/chickenbiryani.jpg"
+                data-description="Fragrant rice cooked with tender chicken pieces and a blend of aromatic spices and herbs."
+                data-price="₹330">Chicken Biryani</li>
+            <li data-id="lambbiryanirice"
+                data-image="../images/lambbiryani.jpg"
+                data-description="Aromatic rice cooked with succulent lamb pieces and a mix of fragrant spices and herbs."
+                data-price="₹390">Lamb Biryani</li>
+            <li data-id="hyderabadibiryani"
+                data-image="../images/hyderabadibiryani.jpg"
+                data-description="A flavorful biryani, with your choice of chicken or mutton, known for its rich and spicy taste."
+                data-price="₹350">Hyderabadi Biryani (Chicken/Mutton)</li>
+        </ul>
+        <div class="item-details-container" style="display: none;">
+            <h3 id="item-name"></h3>
+            <img id="item-image" src="" alt="" style="max-width: 150px; height: auto; margin-bottom: 10px; object-fit: cover;">
+            <p id="item-description"></p>
+            <p class="item-price"></p>
+        </div>
+    </section>
+
+    \
+        <div class="item-details-container" style="display: none;">
+            <h3 id="item-name"></h3>
+            <img id="item-image" src="" alt="" style="max-width: 150px; height: auto; margin-bottom: 10px; object-fit: cover;">
+            <p id="item-description"></p>
+            <p class="item-price"></p>
+        </div>
+    </section>
+
+</body>
+</html>

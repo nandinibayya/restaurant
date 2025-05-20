@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dietary Options</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <script src="../js/script.js" defer></script>
+</head>
+<body>
+
+    <main class="menu-items" id="dietary-menu"></main>
+    <section id="dietary">
+        <h2>Dietary & Light Options</h2>
+        <ul>
+            <li data-id="cucumberonion"
+                data-image="../images/cucumberonion.jpg"
+                data-description="Simple sliced cucumbers and onions, a refreshing and light accompaniment. Ask for lemon."
+                data-price="₹60">Cucumber and Onion Salad</li>
+            <li data-id="sproutsalad"
+                data-image="../images/sproutsalad.jpg"
+                data-description="A healthy mix of sprouts (moong beans, chickpeas, etc.) with chopped vegetables and lemon. Request no heavy dressing."
+                data-price="₹80">Sprouts Salad</li>
+            <li data-id="steamedvegetables"
+                data-image="../images/steamedvegetables.jpg"
+                data-description="A selection of seasonal vegetables, simply steamed. Ask for no oil or heavy seasoning."
+                data-price="₹90">Steamed Vegetables</li>
+            <li data-id="vegetableraita"
+                data-image="../images/vegetableraita.jpg"
+                data-description="Cooling yogurt-based dish with grated cucumber, carrots, or onions. Request minimal salt and no sugar."
+                data-price="₹70">Vegetable Raita</li>
+            <li data-id="clearvegetablesoup"
+                data-image="../images/clearvegetablesoup.jpg"
+                data-description="A light and clear vegetable broth with minimal spices. Request no added oil or cream."
+                data-price="₹90">Clear Vegetable Soup</li>
+        </ul>
+        <div id="item-details" style="display: none;">
+            <h3 id="item-name"></h3>
+            <img id="item-image" src="" alt="" />
+            <p id="item-description"></p>
+            <p id="item-price"></p>
+        </div>
+    </section>
+
+</body>
+</html>
